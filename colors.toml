@@ -4,6 +4,12 @@ accent = "#ff6f61"
 selection = "#e2c8f5"
 muted = "#867a9a"
 
+# Boot splash and login screen: the liftoff sky's orange on the theme's purple.
+splash_background = "#5a17b8"
+splash_foreground = "#ff6f61"
+splash_accent = "#fc9a5a"
+splash_error = "#ffc2cc"
+
 background = "#f1f1f3"
 dark_background = "#ebebed"
 darker_background = "#e2e3e4"
@@ -29,3 +35,6 @@ bright_green = "#309400"
 bright_cyan = "#0089ec"
 bright_blue = "#326fff"
 bright_magenta = "#e600b0"
+
+# The purple lives in the foreground keys, where the app icons do not look for it.
+icon_mark = "#8a3fd6"
